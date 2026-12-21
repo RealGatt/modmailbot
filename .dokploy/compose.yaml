@@ -1,7 +1,7 @@
 {
   "services": {
     "bot": {
-      "image": "oven/bun:1.4.4",
+      "image": "oven/bun:1.5.0-alpine",
       "pull_policy": "if_not_present",
       "init": true,
       "restart": "unless-stopped",
@@ -29,7 +29,7 @@
         },
         {
           "type": "volume",
-          "source": "dependencies",
+          "source": "dependencies_alpine",
           "target": "/app/node_modules"
         },
         {
@@ -73,7 +73,7 @@
     }
   },
   "volumes": {
-    "dependencies": {}
+    "dependencies_alpine": {}
   },
   "networks": {
     "botdata": {
